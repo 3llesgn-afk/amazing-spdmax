@@ -1,0 +1,12 @@
+Category,Measure,Count
+Original Dataset,Total Reviews,313696
+Exclusions,Total Missing/Blank Reviews,912
+Exclusions,Total Duplicates,33198
+Exclusions,Total Invalid Dates,0
+Exclusions,Total Empty Reviews After Text Cleaning,36492
+Exclusions,Total Non-English Reviews,79157
+Exclusions,Total Short Reviews Removed,2910
+Raw vs Cleaned,Total After Cleaning,161027
+Raw vs Cleaned,Total Cleaned (After Pre/Post Filtering),7941
+Pre vs Post,Before Frontiers,2307
+Pre vs Post,After Frontiers,5634
