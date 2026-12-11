@@ -1,0 +1,2 @@
+Test,Chi-square statistic,Degrees of freedom,P-value,Significance level,Statistically significant,All expected cell counts >= 5,Interpretation
+Chi-square test of independence,0.10872558787399689,2,0.9470884462205443,0.05,False,True,No statistically significant association was detected between period and BERT-predicted sentiment category.
